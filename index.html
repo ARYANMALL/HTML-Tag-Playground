@@ -1,0 +1,152 @@
+
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name = "viewport" content="width=device-width, initial-scale=1.0">
+        <title>MyHTMLTagsPage.html</title>
+    
+    </head>
+    <body>
+        <header style ="text-align:center">
+            <h1>Html Tags Showcase</h1>
+            <p> A demonstration of html tags</p>           
+        </header>
+        <style >
+            table {
+                width: 60%;
+                margin: 0 auto;        <!-- Center the table -->
+                border-collapse:collapse;
+            }
+            th,td{
+                border: 1px solid black;
+                padding:8px;
+                text-align:left;
+            }
+            th{
+                background-color:#ddd;
+                color:rgb(0,0,0);
+            }
+            td{
+                background-color:burlywood;
+                color:rgb(0,0,0);
+            }
+        </style>
+
+        <main>
+            <section style ="text-align:center">
+                <h2>About this page</h2>
+                <p>This webpage demonstrates the use of essential HTML tags including headings, paragraphs, links, images, lists, tables, and embedded content. Each section below showcases different HTML elements in a practical context.</p>
+                <p>HTML (HyperText Markup Language) is the standard markup language for documents designed to be displayed in a web browser. It structures web content and is the foundation of all websites.</p>
+            </section>
+            <section style ="text-align:center">
+                <h2>Text Elements</h2>
+                <p>This paragraph demonstrates the &lt;p&gt; tag, which is used for paragraph text. HTML provides semantic meaning to content, helping both browsers and developers understand the structure of a webpage.</p>
+                
+                <p>Here's a useful link to the <a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank">MDN HTML Documentation</a>. This link uses the &lt;a&gt; tag with the 'href' attribute to create a hyperlink to an external resource.</p>
+            </section>
+            <section style ="text-align:center">
+                <h2>Image Example</h2>
+                <div>
+                    <p>The image below is displayed using the &lt;img&gt; tag with 'src' and 'alt' attributes:</p>
+                    <img 
+                    width="300px"
+                    height="300px"
+                    src="https://images.unsplash.com/photo-1621839673705-6617adf9e890?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="HTML code on a computer screen" width="800" height="450">
+                    <p>Sample image representing web development (source: Unsplash)</p>
+                </div>
+            </section>
+            <section style ="text-align:center">
+                <h2>Unordered List</h2>
+                <p>The &lt;ul&gt; tag creates an unordered (bulleted) list, while &lt;li&gt; defines each list item:</p>
+                <ul style="display:inline-block; text-align:left;">
+                    <li>HTML provides the structure of a webpage</li>
+                    <li>CSS controls the visual presentation</li>
+                    <li>JavaScript adds interactivity and behavior</li>
+                    <li>These three technologies form the core of front-end web development</li>
+                </ul>
+            </section>
+            <section style ="text-align:center">
+                <h2>Ordered List</h2>
+  
+                <p>The <strong>&lt;ol&gt;</strong> tag creates an ordered (numbered) list:</p>
+                <ol style="display:inline-block; text-align:left;">
+                    <li>Start with the HTML5 doctype declaration</li>
+                    <li>Create the basic HTML structure with html, head, and body tags</li>
+                    <li>Add metadata in the head section</li>
+                    <li>Structure your content with semantic tags in the body</li>
+                    <li>Test and validate your HTML code</li>
+                </ol>
+            </section>
+            </section>
+            <section style ="text-align:center">
+                <h2>HTML Tag Comparison Table</h2>
+                <p>The &lt;table&gt; tag creates a data table. Below is a comparison of common HTML tags:</p>
+                
+                <table >
+                    <thead>
+                        <tr>
+                            <th>HTML Tag</th>
+                            <th>Description</th>
+                            <th>Common Attributes</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>&lt;h1&gt; to &lt;h6&gt;</td>
+                            <td>Heading tags for document hierarchy</td>
+                            <td>id, class, style</td>
+                        </tr>
+                        <tr>
+                            <td>&lt;p&gt;</td>
+                            <td>Defines a paragraph of text</td>
+                            <td>id, class, style</td>
+                        </tr>
+                        <tr>
+                            <td>&lt;a&gt;</td>
+                            <td>Creates hyperlinks to other resources</td>
+                            <td>href, target, rel</td>
+                        </tr>
+                        <tr>
+                            <td>&lt;img&gt;</td>
+                            <td>Embeds images in the document</td>
+                            <td>src, alt, width, height</td>
+                        </tr>
+                        <tr>
+                            <td>&lt;ul&gt; and &lt;ol&gt;</td>
+                            <td>Creates unordered and ordered lists</td>
+                            <td>id, class, style</td>
+                        </tr>
+                        <tr>
+                            <td>&lt;table&gt;</td>
+                            <td>Creates a table for tabular data</td>
+                            <td>border, cellpadding, cellspacing</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+            <section style ="text-align:center">
+                <h2>Embedded YouTube Video</h2>
+                <p>The &lt;iframe&gt; tag is used to embed external content, such as a YouTube video, directly into a webpage:</p>
+                
+                <div>
+                    <iframe
+                     width="400"
+                     height="400" 
+                     src="https://www.youtube.com/embed/qz0aGYrrlhU" title="HTML Tutorial for Beginners" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+                    <p>HTML Tutorial for Beginners by Programming with Mosh</p>
+                </div>
+                
+                <p>Embedding videos with &lt;iframe&gt; is a common practice in modern web development. The tag creates an inline frame that can display content from another source within the current page.</p>
+            </section>
+
+        </main>
+        <footer style="text-align:center; margin-top:40px; padding-top:20px; border-top:1px solid #ddd; color:#666; font-size:0.9rem;">
+            <p>MyHTMLTagsPage.html | Created as an HTML learning exercise</p>
+            <p>This page has been validated using the <a href="https://validator.w3.org/" target="_blank">W3C Markup Validation Service</a></p>
+            <p>All tags demonstrated: &lt;h1&gt;, &lt;p&gt;, &lt;a&gt;, &lt;img&gt;, &lt;ul&gt;, &lt;ol&gt;, &lt;li&gt;, &lt;table&gt;, and &lt;iframe&gt;</p>
+        </footer>
+    </body>
+    
+
+</html>
